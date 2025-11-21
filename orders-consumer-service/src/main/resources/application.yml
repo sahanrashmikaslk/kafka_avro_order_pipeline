@@ -1,0 +1,20 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: orders-consumer-service
+  kafka:
+    listener:
+      ack-mode: record
+
+app:
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP:localhost:9092}
+    consumer-group: ${ORDERS_CONSUMER_GROUP:orders-consumer-group}
+    dlq-monitor-group: ${ORDERS_DLQ_MONITOR_GROUP:orders-dlq-monitor}
+    topic:
+      orders: ${ORDERS_TOPIC:orders}
+      dlq: ${ORDERS_DLQ_TOPIC:orders.dlq}
+  consumer:
+    dlq-tracking-size: 10

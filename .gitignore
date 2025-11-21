@@ -1,0 +1,83 @@
+# Maven / Java
+target/
+*.iml
+.classpath
+.project
+.settings/
+.idea/
+*.log
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+spring-boot-*.log
+application-*.yml
+!application.yml
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+build/
+.vite/
+*.local
+
+# Dependencies
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Testing
+coverage/
+*.coverage
+.nyc_output/
+
+# OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# Logs
+logs/
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Kafka data (if running locally)
+kafka-data/
+zookeeper-data/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache

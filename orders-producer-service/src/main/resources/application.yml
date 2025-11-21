@@ -1,0 +1,14 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: orders-producer-service
+
+app:
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP:localhost:9092}
+    topic:
+      orders: ${ORDERS_TOPIC:orders}
+  producer:
+    recent-size: 10
